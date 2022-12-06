@@ -1,6 +1,6 @@
   ###  ASAL SAYILAR
 
-    Matematik deyince aklımıza hemen sayılar geliyor.
+Matematik deyince aklımıza hemen sayılar geliyor.
 Bu sayıların içinde bazı eşsiz sayılar vardır. Bunların en temel özelliği kimseye(diğer sayılara)muhtaç olmaması ,
 tek başına bir değeri olmasıdır.Kimden mi bahsediyorum? Tabi ki** asal sayılar**.
 Adeta bağımsızlığını oluşturan bu sayılar hiç kimseye boyun eğmem ,
